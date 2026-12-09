@@ -35,11 +35,11 @@ Some answers come from what **you** built, and some from the full FinnacleDesk y
 
 For each question, write two or three sentences in your own words, with one real number or file name from your build.
 
-1.
-2.
+1. handler takes question and send to necessary part, search finds necessary rules from the handbook we have and gemini reads the rules and finds answer. seperating helps in easier understanding and modularity
+2. we always dont know if it is right, still we see the rule from handbook like fin001 etc and confidence score and only real are shown like fin099 isnt shown
 3.
 4. We retry exponentially. 1st takes 1sec wait, then 2nd takes 2sec wait then 3rd try takes 8second wait. If we dont get reply after 3 tries, we abort and see error message.
-5.
-6.
+5. gemini gets the question in module 1, and in module 2 it gets question and 5 closest rules from our handbook. it should go. the whole handbook should not go.
+6. we use vector, filtering etc
 7. 1 answer includes the input and output cost. for approx, my 1 input was about 44 tokens and output was 37 so total 81 tockents costed. It takes about 1-5 seconds depending on the input/output. If it fails it is retried increasing time required.
-8.
+8.in mod 1 we did basic question reaches gemini and we get answer, in mod 2 we added rag and gave handbook, it is seperated in 12 rules and then closest 5 are found acc. our input and sent to gemini
