@@ -38,8 +38,8 @@ For each question, write two or three sentences in your own words, with one real
 1.
 2.
 3.
-4.
+4. We retry exponentially. 1st takes 1sec wait, then 2nd takes 2sec wait then 3rd try takes 8second wait. If we dont get reply after 3 tries, we abort and see error message.
 5.
 6.
-7.
+7. 1 answer includes the input and output cost. for approx, my 1 input was about 44 tokens and output was 37 so total 81 tockents costed. It takes about 1-5 seconds depending on the input/output. If it fails it is retried increasing time required.
 8.
