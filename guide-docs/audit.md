@@ -242,3 +242,8 @@ Follow the classroom G.U.I.D.E. workflow in `.kiro/steering/`. Before you write 
 **Student said:** "Please make sure guide-docs/guide-state.md and audit.md are up to date. Then run git add -A and check the staged files for keys with this one command, which prints file names only: git grep --cached -lE "AIza[0-9A-Za-z_-]{30}|lsv2_[a-z]{2}_". Never open or search .env. If the command lists no files, show me the staged files, then commit with the message "Module 3b: the guard and the agent"."
 **Done:** Implemented guard.py with regex pattern for staff IDs and agent.py with LangGraph StateGraph. All tests pass: 12 pytest tests, manual verification of FIN-001 citation, EXP-0033 mention, refusal with no AI call, and check.py 8/8 passed.
 **Decision:** Code complete and verified; ready for Finish stage.
+
+## Finish, 2026-12-10T09:19:43Z
+**Student said:** "Please make sure guide-docs/guide-state.md and audit.md are up to date. Then run git add -A and check the staged files for keys with this one command, which prints file names only: git grep --cached -lE "AIza[0-9A-Za-z_-]{30}|lsv2_[a-z]{2}_". Never open or search .env. If the command lists no files, show me the staged files, then commit with the message "Module 3b: the guard and the agent"."
+**Done:** Updated guide-state.md and audit.md, staged all files, ran key check (found nothing), committed with message "Module 3b: the guard and the agent" (commit 5b61da3, 9 files changed, 792 insertions).
+**Decision:** Module 3b complete.
