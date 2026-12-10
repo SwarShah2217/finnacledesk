@@ -42,4 +42,4 @@ For each question, write two or three sentences in your own words, with one real
 5. gemini gets the question in module 1, and in module 2 it gets question and 5 closest rules from our handbook. it should go. the whole handbook should not go.
 6. we use vector, filtering etc
 7. 1 answer includes the input and output cost. for approx, my 1 input was about 44 tokens and output was 37 so total 81 tockents costed. It takes about 1-5 seconds depending on the input/output. If it fails it is retried increasing time required.
-8.in mod 1 we did basic question reaches gemini and we get answer, in mod 2 we added rag and gave handbook, it is seperated in 12 rules and then closest 5 are found acc. our input and sent to gemini
+8. in mod 1 we did basic question reaches gemini and we get answer, in mod 2 we added rag and gave handbook, it is seperated in 12 rules and then closest 5 are found acc. our input and sent to gemini
